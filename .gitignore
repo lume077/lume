@@ -1,0 +1,7 @@
+# 放在這個資料夾最外層的個人圖片不要上傳到 GitHub（網站的圖都在 assets 裡）
+/*.jpg
+/*.jpeg
+/*.png
+/*.heic
+/*.mp4
+/*.mov

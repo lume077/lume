@@ -25,11 +25,11 @@
   const GROUPS = [
     { id: 'shiguang', name: '拾光', sub: '每日', lic: 'moon', items: ['home', 'plan'] },
     { id: 'xinyu', name: '心羽', sub: '心事', lic: 'feather', items: ['diary', 'murmurs', 'tarot', 'body'] },
-    { id: 'xinghen', name: '星痕', sub: '收藏', lic: 'star', items: ['firsts', 'notes', 'review'] },
+    { id: 'xinghen', name: '星痕', sub: '收藏', lic: 'star', items: ['firsts', 'memorials', 'notes', 'review'] },
     { id: 'huajing', name: '花徑', sub: '小角落', lic: 'flower', items: ['water', 'period', 'reading', 'outfit', 'wishes'], closed: true }
   ];
   const PLAN_IDS = ['today', 'todo', 'study'];
-  const NAV = ['home', 'today', 'todo', 'study', 'diary', 'murmurs', 'tarot', 'firsts', 'notes', 'review',
+  const NAV = ['home', 'today', 'todo', 'study', 'diary', 'murmurs', 'tarot', 'firsts', 'memorials', 'notes', 'review',
     'body', 'water', 'period', 'reading', 'outfit', 'wishes'];
   let cur = 'home';
   let lastPlan = 'today';
@@ -108,7 +108,7 @@
         NAV.map(id => {
           const k = {
             home: 'countdowns', today: 'todos', todo: 'futureTodos', study: 'studies', water: 'weights', reading: 'books',
-            diary: 'diary', murmurs: 'murmurs', tarot: 'tarot', firsts: 'firsts', notes: 'notes', body: 'bodyLogs',
+            diary: 'diary', murmurs: 'murmurs', tarot: 'tarot', firsts: 'firsts', memorials: 'memorials', notes: 'notes', body: 'bodyLogs',
             outfit: 'outfits', period: null, wishes: 'wishes', review: null
           }[id];
           if (id === 'review') return '';
@@ -707,7 +707,7 @@
 
     // Service Worker（版本號更新的版本會自動清掉舊快取）
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
-      navigator.serviceWorker.register('sw.js?v=21').catch(() => { });
+      navigator.serviceWorker.register('sw.js?v=22').catch(() => { });
     }
   }
 

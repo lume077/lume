@@ -1,5 +1,5 @@
 /* Lume · 我的光 — Service Worker：離線快取 */
-const CACHE = 'lume-v2-21';
+const CACHE = 'lume-v2-22';
 const ASSETS = [
   './',
   './index.html',
@@ -27,6 +27,7 @@ const ASSETS = [
   './assets/js/modules/body.js',
   './assets/js/modules/tarot.js',
   './assets/js/modules/firsts.js',
+  './assets/js/modules/memorials.js',
   './assets/js/modules/notes.js',
   './assets/js/modules/outfit.js',
   './assets/js/modules/period.js',

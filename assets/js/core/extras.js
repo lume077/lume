@@ -33,6 +33,8 @@ window.Lume = window.Lume || {}; window.Lume.modules = window.Lume.modules || {}
   if (L.ICONS) {
     L.ICONS.feather = '<svg viewBox="0 0 64 64" fill="none"><path d="M50 12c-14 0-28 10-30 28l-4 12 12-4c18-2 28-16 28-30z" fill="#EEE6F8" stroke="#9A82CF" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 52L44 22M26 40h12M30 32h10" stroke="#9A82CF" stroke-width="1.6" stroke-linecap="round"/></svg>';
     L.ICONS.chart = '<svg viewBox="0 0 64 64" fill="none"><rect x="10" y="10" width="44" height="44" rx="10" fill="#F4F1FD" stroke="#9A82CF" stroke-width="1.8"/><path d="M20 44V34M30 44V22M40 44V30M48 44V26" stroke="#9A82CF" stroke-width="3" stroke-linecap="round"/><path d="M46 14l1.2 2.6 2.6 1.2-2.6 1.2L46 21.6l-1.2-2.6-2.6-1.2 2.6-1.2z" fill="#F6DDE4"/></svg>';
+    /* 緣：蓋著愛心封蠟的信封（收藏和別人之間的緣分） */
+    L.ICONS.keepsake = '<svg viewBox="0 0 64 64" fill="none"><rect x="9" y="17" width="46" height="32" rx="6" fill="#FBF3F7" stroke="#9A82CF" stroke-width="1.8"/><path d="M10 20l22 15 22-15" stroke="#9A82CF" stroke-width="1.7" stroke-linejoin="round" fill="none"/><path d="M32 46s-7-4.4-7-8.8a3.9 3.9 0 0 1 7-2.4 3.9 3.9 0 0 1 7 2.4c0 4.4-7 8.8-7 8.8z" fill="#F2B8C9" stroke="#DE9AB2" stroke-width="1.4" stroke-linejoin="round"/><path d="M48 8l1.3 2.8 2.8 1.3-2.8 1.3L48 16.2l-1.3-2.8-2.8-1.3 2.8-1.3z" fill="#E6E6FA" stroke="#A98BD9" stroke-width="1" stroke-linejoin="round"/></svg>';
     L.ICONS.calHeart = '<svg viewBox="0 0 64 64" fill="none"><rect x="10" y="14" width="44" height="40" rx="8" fill="#F4F1FD" stroke="#9A82CF" stroke-width="1.8"/><path d="M10 26h44" stroke="#9A82CF" stroke-width="1.6"/><path d="M22 8v10M42 8v10" stroke="#7E68B5" stroke-width="2" stroke-linecap="round"/><path d="M32 47s-8-5-8-10a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8c0 5-8 10-8 10z" fill="#F6DDE4" stroke="#DE9AB2" stroke-width="1.5"/></svg>';
   }
 
@@ -106,7 +108,7 @@ window.Lume = window.Lume || {}; window.Lume.modules = window.Lume.modules || {}
   /* ---------------- 全站搜尋 ---------------- */
   const SOURCES = [
     ['diary', 'diary', '日記'], ['murmurs', 'murmurs', '碎碎念'], ['notes', 'notes', '文案'],
-    ['tarot', 'tarot', '塔羅'], ['firsts', 'firsts', '初'], ['todos', 'today', '今日計畫'],
+    ['tarot', 'tarot', '塔羅'], ['firsts', 'firsts', '初'], ['memorials', 'memorials', '緣'], ['todos', 'today', '今日計畫'],
     ['futureTodos', 'todo', '待辦'], ['studies', 'study', '學習'], ['dates', 'home', '約會'],
     ['countdowns', 'home', '重要日子'], ['wishes', 'wishes', '願望'], ['books', 'reading', '書'],
     ['dramas', 'reading', '劇'], ['bodyLogs', 'body', '健康'], ['wardrobe', 'outfit', '衣櫃']

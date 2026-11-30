@@ -30,6 +30,7 @@ window.Lume = window.Lume || {};
     diary: [],
     murmurs: [],                                   // 碎碎念：[{text, date, tags, images}]
     firsts: [],                                    // 「初」成就記錄：[{title,date,cat,feeling,images}]
+    memorials: [],                                 // 「緣」緣分記錄：[{title,who,date,kind,feeling,images}]
     bodyLogs: [],                                  // 身體狀態日記：[{date, symptoms:[{n,lv}], note}]
     tarot: [],
     tarotWeekly: [],

@@ -171,6 +171,7 @@ window.Lume = window.Lume || {}; window.Lume.modules = window.Lume.modules || {}
     add(Store.db.diary, '日記', 'diary', r => (r.title ? r.title + '｜' : '') + (r.text || ''));
     add(Store.db.murmurs, '碎碎念', 'murmurs', r => r.text);
     add(Store.db.firsts, '第一次', 'firsts', r => (r.title || '') + (r.feeling ? '｜' + r.feeling : ''));
+    add(Store.db.memorials, '緣分', 'memorials', r => (r.title || '') + (r.who ? '（' + r.who + '）' : '') + (r.feeling ? '｜' + r.feeling : ''));
     pick.sort((a, b) => b.y - a.y);
     return '<div class="card"><h3>' + icon('moon') + '去年的今天</h3>' +
       (pick.length ? pick.slice(0, 3).map(p =>

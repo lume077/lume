@@ -27,7 +27,7 @@ window.Lume = window.Lume || {};
   const BC_NAME = 'lume-v2-sync';
 
   const ARR_KEYS = ['countdowns', 'dates', 'todos', 'futureTodos', 'weights', 'books', 'dramas',
-    'readingLogs', 'diary', 'murmurs', 'studies', 'firsts', 'bodyLogs', 'tarot', 'tarotWeekly', 'notes', 'outfits', 'wardrobe', 'wishes'];
+    'readingLogs', 'diary', 'murmurs', 'studies', 'firsts', 'memorials', 'bodyLogs', 'tarot', 'tarotWeekly', 'notes', 'outfits', 'wardrobe', 'wishes'];
   const MAP_KEYS = ['water', 'diet'];
   const DOC_KEYS = ['profile', 'quotes', 'readingGoal'];
 

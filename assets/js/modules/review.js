@@ -21,6 +21,7 @@ window.Lume = window.Lume || {}; window.Lume.modules = window.Lume.modules || {}
       const diary = arr('diary').filter(r => inMonth(r.date, ym));
       const murmurs = arr('murmurs').filter(r => inMonth(r.date, ym));
       const firsts = arr('firsts').filter(r => inMonth(r.date, ym));
+      const memorials = arr('memorials').filter(r => inMonth(r.date, ym));
       const studies = arr('studies').filter(r => inMonth(r.date, ym));
       const todos = arr('todos').filter(r => inMonth(r.date, ym));
       const tarot = arr('tarot').filter(r => inMonth(r.date, ym));
@@ -75,6 +76,10 @@ window.Lume = window.Lume || {}; window.Lume.modules = window.Lume.modules || {}
 
         (firsts.length ? '<div class="card"><h3>' + icon('sprout') + '這個月解鎖的第一次</h3><ul class="rv-list" style="margin:0;padding-left:18px">' +
           firsts.slice().sort((a, b) => a.date < b.date ? -1 : 1).map(f => '<li>' + U.esc(f.title || '') + ' <span class="muted">' + md(f.date) + '</span></li>').join('') + '</ul></div>' : '') +
+
+        (memorials.length ? '<div class="card"><h3>' + icon('keepsake') + '這個月的緣分</h3><ul class="rv-list" style="margin:0;padding-left:18px">' +
+          memorials.slice().sort((a, b) => a.date < b.date ? -1 : 1).map(f => '<li>' + U.esc(f.title || '') + (f.who ? ' · ' + U.esc(f.who) : '') +
+            ' <span class="muted">' + md(f.date) + '</span></li>').join('') + '</ul></div>' : '') +
 
         '<div class="card"><h3>' + icon('bulb') + '學習</h3>' +
         '<div class="kv"><span>排了幾項</span><b>' + studies.length + '</b></div>' +
